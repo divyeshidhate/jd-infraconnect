@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JD Infraconnect brand kit</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<meta name="claude:search" content="Brand guidelines for JD Infraconnect, a steel purlin manufacturer: logo variants, clear space, colour palette with HEX, RGB and CMYK, typography, imagery rules and nine merch and merch mockups such as mugs, tote bags, T-shirts, caps, helmets and bottles. Navy, blue and orange style guide.">
+<style>
+:root{color-scheme:light;--blue:#2353A3;--or:#E1713A;--btn:#B9521D;--navy:#10243A;--ink:#142233;--steel:#526477;--line:#DCE2E8;--soft:#F3F5F7}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;color:var(--navy);line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:800} h2{font-size:clamp(28px,3.4vw,42px);font-weight:800} h3{font-size:19px}
+p{margin:0 0 1em}
+.band{padding:clamp(48px,6vw,96px) max(5vw,20px)}
+.in{max-width:1240px;margin:0 auto}
+.soft{background:var(--soft)} .dark{background:var(--navy);color:#C9D6E3} .dark h2,.dark h3{color:#fff}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--steel);max-width:64ch} .dark .lead{color:#B9C8D8}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .in{display:flex;gap:4px;overflow-x:auto;padding:10px max(5vw,20px);max-width:none}
+nav.toc a{flex:none;padding:10px 14px;border-radius:8px;font:600 15px Manrope,sans-serif;color:var(--ink);text-decoration:none}
+nav.toc a:hover{background:var(--soft);color:var(--blue)}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(92vh,760px)}
+.cover .l{background:#fff;display:grid;place-items:center;padding:48px max(5vw,20px)}
+.cover .l img{width:min(100%,520px)}
+.cover .r{background:var(--navy);color:#C9D6E3;display:flex;flex-direction:column;justify-content:center;padding:48px max(5vw,24px);position:relative;overflow:hidden}
+.cover .r h1{color:#fff}
+.cover .r .lead{color:#B9C8D8}
+.cover .bars{display:flex;height:14px;margin-top:32px;border-radius:7px;overflow:hidden;max-width:420px}
+.cover .bars i{display:block}
+.cover svg.deco{position:absolute;right:-40px;bottom:-30px;width:320px;opacity:.12}
+@media(max-width:860px){.cover{grid-template-columns:minmax(0,1fr)}.cover .l{min-height:340px}}
+.g{display:grid;gap:20px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))} .g3{grid-template-columns:repeat(3,minmax(0,1fr))} .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1000px){.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g4,.g3,.g2{grid-template-columns:minmax(0,1fr)}}
+.lg{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.lg .well{aspect-ratio:4/3;display:grid;place-items:center;padding:26px}
+.lg .well img{max-height:100%;width:auto;max-width:100%}
+.lg figcaption{padding:16px 18px;border-top:1px solid var(--line);display:grid;gap:4px;font-size:15px;color:var(--steel)}
+.lg b{color:var(--navy);font-family:Manrope,sans-serif;font-size:16.5px}
+code{font:13.5px ui-monospace,Menlo,monospace;color:var(--blue);overflow-wrap:anywhere}
+.rules{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.rules{grid-template-columns:minmax(0,1fr)}}
+.cs{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--line)}
+.cs svg{width:100%;height:auto}
+.dont{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1000px){.dont{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dont figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dont .w{aspect-ratio:4/3;display:grid;place-items:center;padding:20px;position:relative}
+.dont .w::after{content:"";position:absolute;inset:12px;background:linear-gradient(to top right,transparent calc(50% - 2px),#C0392B calc(50% - 2px),#C0392B calc(50% + 2px),transparent calc(50% + 2px));opacity:.85;pointer-events:none}
+.dont img{max-height:100%;width:auto}
+.dont figcaption{padding:12px 14px;font-size:14.5px;border-top:1px solid var(--line)}
+.sw .chip{border-radius:14px 14px 0 0;aspect-ratio:16/10;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+.sw .chip b{font:800 19px Manrope,sans-serif} .sw .chip span{font:600 15px ui-monospace,Menlo,monospace;opacity:.9}
+.sw{border:1px solid var(--line);border-radius:14px;background:#fff}
+.sw dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;padding:14px 18px 0;font-size:14.5px}
+.sw dt{font-weight:600;color:var(--navy)} .sw dd{margin:0;color:var(--steel);font-variant-numeric:tabular-nums}
+.sw p{padding:8px 18px 18px;margin:0;font-size:14.5px;color:var(--steel)}
+.ratio{display:flex;height:56px;border-radius:12px;overflow:hidden;margin-top:28px}
+.ratio div{display:flex;align-items:center;padding:0 14px;font:700 14px Manrope,sans-serif;white-space:nowrap;overflow:hidden}
+.type{border:1px solid var(--line);border-radius:14px;padding:26px;background:#fff}
+.type .big{font-size:clamp(38px,5vw,60px);line-height:1;color:var(--navy);margin:8px 0 16px;overflow-wrap:anywhere}
+.type .meta{font-size:14.5px;color:var(--steel)}
+.scale{display:grid;gap:14px;margin-top:28px}
+.scale div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px}
+.scale span{font-size:14px;color:var(--steel)}
+@media(max-width:600px){.scale div{grid-template-columns:minmax(0,1fr)}}
+.icons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.icons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.icons div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center;font:700 15px Manrope,sans-serif;color:var(--navy)}
+.icons svg{width:96px;height:96px;margin:0 auto 10px;display:block}
+.ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:700px){.ph{grid-template-columns:minmax(0,1fr)}}
+.ph ul{margin:0;padding-left:1.2em} .ph li{margin-bottom:.5em}
+.ph .do,.ph .no{background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line)}
+.ph .do h3{color:#1E7A46} .ph .no h3{color:#A93226}
+.mk{margin:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.mk img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mk figcaption{padding:14px 18px 18px;display:grid;gap:4px;font-size:15px;color:var(--steel)}
+.mk b{font:700 17px Manrope,sans-serif;color:var(--navy)}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top} tr:last-child td{border-bottom:0}
+.voice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.voice{grid-template-columns:minmax(0,1fr)}}
+.voice div{background:var(--navy-2,#173250);border-radius:14px;padding:24px}
+.voice b{display:block;color:#fff;font:800 20px Manrope,sans-serif;margin-bottom:6px}
+footer{padding:32px max(5vw,20px);font-size:14px;color:var(--steel);border-top:1px solid var(--line)}
+nav.toc{position:sticky} nav.toc .in{scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);padding-right:48px} nav.toc .in::-webkit-scrollbar{display:none}
+@media(min-width:1180px){nav.toc .in{-webkit-mask-image:none;mask-image:none;justify-content:center}}
+@media(max-width:860px){.cover{min-height:0}.cover .l{min-height:0;padding:40px 24px}.cover .l img{width:min(88%,380px)}.cover .r{padding:44px 24px 52px}.cover svg.deco{width:200px;right:-30px}}
+@media(max-width:700px){.ratio{flex-direction:column;height:auto}.ratio div{min-height:44px}}
+@media(max-width:600px){.sw .chip{aspect-ratio:auto;min-height:110px}.lg .well{aspect-ratio:16/10;padding:20px}.cs{padding:14px}.type{padding:20px}.band{padding-left:20px;padding-right:20px}nav.toc a{padding:9px 11px;font-size:14.5px}td{padding:12px 14px}}
+@media(min-width:601px) and (max-width:1000px){.dont figcaption{font-size:15px}}
+td:first-child code{overflow-wrap:normal;white-space:nowrap}
+@media(max-width:600px){table,tbody,tr,td{display:block} td:first-child{padding-bottom:2px;border-bottom:0}}
+</style>
+</head>
+<body>
+<header class="cover">
+<div class="l"><img src="logo/svg/jd-logo-full-color.svg" alt="JD Infraconnect logo"></div>
+<div class="r">
+<h1>JD Infraconnect brand kit</h1>
+<p class="lead">How to use the logo, colours, type and imagery so every website page, uniform and gift looks like one company.</p>
+<div class="bars"><i style="flex:4;background:#10243A;outline:1px solid #2A4565"></i><i style="flex:3;background:#2353A3"></i><i style="flex:2;background:#E1713A"></i><i style="flex:1;background:#fff"></i></div>
+<svg class="deco" viewBox="0 0 200 240" fill="none" stroke="#fff" stroke-width="12"><path d="M150 62V36H70v168h80v-26"/></svg>
+</div>
+</header>
+<nav class="toc" aria-label="Sections"><div class="in">
+<a href="#logo">Logo</a><a href="#usage">Logo rules</a><a href="#colour">Colour</a><a href="#type">Typography</a><a href="#graphics">Graphics</a><a href="#photo">Photography</a><a href="#voice">Voice</a><a href="#merch">Merch</a><a href="#files">Files</a>
+</div></nav>
+
+<section class="band" id="logo"><div class="in">
+<h2>The logo stays exactly as it is</h2>
+<p class="lead">The original JD Infraconnect logo, redrawn as a clean vector in its original colours so it prints sharp at any size. It has a transparent background and is never recoloured, so it looks the same everywhere.</p>
+<div class="g g2" style="margin-top:32px"><figure class="lg"><div class="well" style="background:#fff"><img src="logo/svg/jd-logo-full-color.svg" alt="The JD Infraconnect logo"></div><figcaption><b>The JD Infraconnect logo</b><span>The original logo, unchanged: same shapes, same colours, transparent background. Use it everywhere.</span><code>jd-logo-full-color.svg</code></figcaption></figure><figure class="lg"><div class="well" style="background:#fff"><img src="logo/svg/jd-monogram-color.svg" alt="Favicon crop"></div><figcaption><b>Favicon crop</b><span>The JD letters cut from the same logo, only where the full logo cannot fit: browser tab and app icon.</span><code>jd-monogram-color.svg</code></figcaption></figure></div>
+</div></section>
+
+<section class="band soft" id="usage"><div class="in">
+<h2>Give the logo room, and keep it on light ground</h2>
+<div class="rules">
+<div class="cs"><svg viewBox="0 0 640 400" role="img" aria-label="Clear space diagram">
+<rect x="60" y="40" width="520" height="320" fill="none" stroke="#E1713A" stroke-width="2" stroke-dasharray="8 6"/>
+<image href="logo/svg/jd-logo-full-color.svg" x="120" y="110" width="400" height="180"/>
+<rect x="120" y="110" width="400" height="180" fill="none" stroke="#9AA8B6" stroke-width="1"/>
+<g fill="#E1713A" font-family="Manrope,sans-serif" font-weight="800" font-size="20"><text x="96" y="210">D</text><text x="530" y="210">D</text><text x="314" y="66">D</text><text x="314" y="350">D</text></g>
+</svg></div>
+<div>
+<h3>Clear space</h3><p>Keep empty space around the logo equal to the height of the D in the monogram on every side. No text, edges or images inside it.</p>
+<h3>Minimum size</h3><p>30 mm wide in print and 160 px on screen. Smaller than that, the tagline and Marathi name stop being readable.</p>
+<h3>Backgrounds</h3><p>The logo is always used in its original colours, on white or light grey. On navy, photos or busy surfaces, place it on a white panel, as in the website footer and the navy merch.</p>
+</div></div>
+<h3 style="margin-top:44px">Never do this</h3>
+<div class="dont">
+<figure><div class="w"><img src="logo/svg/jd-logo-full-color.svg" alt="" style="width:60%;height:auto;max-height:none;transform:scaleX(1.5)"></div><figcaption>Stretch or squash it</figcaption></figure>
+<figure><div class="w"><img src="logo/svg/jd-logo-full-color.svg" alt="" style="filter:hue-rotate(140deg)"></div><figcaption>Change the colours</figcaption></figure>
+<figure><div class="w" style="background:#2353A3"><img src="logo/svg/jd-logo-full-color.svg" alt=""></div><figcaption>Put it straight on blue or navy</figcaption></figure>
+<figure><div class="w"><img src="logo/svg/jd-logo-full-color.svg" alt="" style="transform:rotate(-12deg);filter:drop-shadow(6px 6px 4px rgba(0,0,0,.5))"></div><figcaption>Rotate it or add effects</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="colour"><div class="in">
+<h2>Navy, JD blue and JD orange</h2>
+<p class="lead">Blue and orange come straight from the logo. Navy and steel grey ground them for an industrial, technical feel. CMYK values are approximate: ask the printer to proof against the HEX values.</p>
+<div class="ratio" aria-label="Colour proportions"><div style="flex:40;background:#fff;color:#10243A;box-shadow:inset 0 0 0 1px #DCE2E8">White 40%</div><div style="flex:25;background:#10243A;color:#fff">Navy 25%</div><div style="flex:15;background:#F3F5F7;color:#10243A">Light grey 15%</div><div style="flex:12;background:#2353A3;color:#fff">Blue 12%</div><div style="flex:8;background:#E1713A;color:#10243A">Orange 8%</div></div>
+<div class="g g4" style="margin-top:28px"><div class="sw"><div class="chip" style="background:#2756A1;color:#fff"><b>JD Blue</b><span>#2756A1</span></div>
+<dl><dt>RGB</dt><dd>39, 86, 161</dd><dt>CMYK</dt><dd>76, 47, 0, 37</dd></dl><p>The J in the logo. Links, secondary buttons, icons, the CTA band.</p></div><div class="sw"><div class="chip" style="background:#E1763D;color:#10243A"><b>JD Orange</b><span>#E1763D</span></div>
+<dl><dt>RGB</dt><dd>225, 118, 61</dd><dt>CMYK</dt><dd>0, 48, 73, 12</dd></dl><p>The D in the logo. Accents, highlights, rules, illustration. Not for small text on white.</p></div><div class="sw"><div class="chip" style="background:#10243A;color:#fff"><b>Navy</b><span>#10243A</span></div>
+<dl><dt>RGB</dt><dd>16, 36, 58</dd><dt>CMYK</dt><dd>72, 38, 0, 77</dd></dl><p>Headings, hero and footer backgrounds, uniforms, merch base colour.</p></div><div class="sw"><div class="chip" style="background:#526477;color:#fff"><b>Steel grey</b><span>#526477</span></div>
+<dl><dt>RGB</dt><dd>82, 100, 119</dd><dt>CMYK</dt><dd>31, 16, 0, 53</dd></dl><p>Body copy on white, captions and supporting text.</p></div><div class="sw"><div class="chip" style="background:#505152;color:#fff"><b>Logo grey</b><span>#505152</span></div>
+<dl><dt>RGB</dt><dd>80, 81, 82</dd><dt>CMYK</dt><dd>2, 1, 0, 68</dd></dl><p>INFRACONNECT and the tagline inside the logo only.</p></div><div class="sw"><div class="chip" style="background:#B9521D;color:#fff"><b>Button orange</b><span>#B9521D</span></div>
+<dl><dt>RGB</dt><dd>185, 82, 29</dd><dt>CMYK</dt><dd>0, 56, 84, 27</dd></dl><p>Primary buttons with white text (passes contrast where JD Orange does not).</p></div><div class="sw"><div class="chip" style="background:#F3F5F7;color:#10243A;box-shadow:inset 0 0 0 1px #DCE2E8"><b>Light grey</b><span>#F3F5F7</span></div>
+<dl><dt>RGB</dt><dd>243, 245, 247</dd><dt>CMYK</dt><dd>2, 1, 0, 3</dd></dl><p>Alternate section backgrounds, cards, product image wells.</p></div><div class="sw"><div class="chip" style="background:#FFFFFF;color:#10243A;box-shadow:inset 0 0 0 1px #DCE2E8"><b>White</b><span>#FFFFFF</span></div>
+<dl><dt>RGB</dt><dd>255, 255, 255</dd><dt>CMYK</dt><dd>0, 0, 0, 0</dd></dl><p>Main background. The logo always sits on white or a white panel.</p></div></div>
+</div></section>
+
+<section class="band soft" id="type"><div class="in">
+<h2>Manrope for headings, Inter for reading</h2>
+<p class="lead">Both are free Google Fonts, so they work on the website, in Word and Canva, and at any printer. The logo's own lettering is never retyped.</p>
+<div class="g g2" style="margin-top:28px">
+<div class="type"><div class="meta">Headings · Manrope ExtraBold and Bold</div><div class="big" style="font-family:Manrope;font-weight:800">Stronger structures</div><div class="meta">Website headings, brochure titles, signage lines, merch text.</div></div>
+<div class="type"><div class="meta">Body · Inter Regular, Medium, SemiBold</div><div class="big" style="font-family:Inter;font-weight:500;font-size:clamp(30px,3.6vw,44px)">Galvanized C and Z purlins, cut to length.</div><div class="meta">Paragraphs, quotations, forms, tables and captions.</div></div>
+<div class="type"><div class="meta">Marathi · Noto Sans Devanagari</div><div class="big" style="font-family:'Noto Sans Devanagari';font-weight:800">सी आणि झेड पर्लिन्स</div><div class="meta">Any Marathi text beside the logo, on signage and local print.</div></div>
+<div class="type"><div class="meta">Inside the logo only · Cinzel and Encode Sans Condensed</div><div class="big" style="font-family:Cinzel;font-weight:600;font-size:clamp(30px,3.6vw,44px)">Infraconnect</div><div class="meta" style="font-family:'Encode Sans Condensed';font-weight:600;font-size:18px;color:#4A4A4A">pre-engineering structural components</div></div>
+</div>
+<div class="scale">
+<div><span>Display · 56 px / 800</span><b style="font:800 clamp(30px,4vw,56px)/1.05 Manrope;color:#10243A">Precision in every profile</b></div>
+<div><span>Heading · 40 px / 800</span><b style="font:800 clamp(26px,3vw,40px)/1.1 Manrope;color:#10243A">Our products</b></div>
+<div><span>Subheading · 22 px / 700</span><b style="font:700 22px/1.2 Manrope;color:#10243A">Z Purlins</b></div>
+<div><span>Body · 16.5 px / 400</span><p style="margin:0">Roll-formed from galvanized steel coil for consistent, precise dimensions.</p></div>
+<div><span>Caption · 14 px / 500</span><p style="margin:0;font-size:14px;font-weight:500;color:#526477">Sizes are confirmed with each quotation.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="graphics"><div class="in">
+<h2>The products are the pattern</h2>
+<p class="lead">Simple line drawings of the four product profiles act as icons, illustrations and background patterns. Draw them in steel grey or white, with dimension lines in JD orange.</p>
+<div class="icons" style="margin-top:28px">
+<div><svg viewBox="0 0 200 240" fill="none" stroke="#5E7186" stroke-width="12"><path d="M150 62V36H70v168h80v-26"/><path d="M44 36v168" stroke="#E1713A" stroke-width="3"/></svg>C Purlin</div>
+<div><svg viewBox="0 0 200 240" fill="none" stroke="#5E7186" stroke-width="12"><path d="M160 64V36h-60v168H40v-28"/><path d="M186 36v168" stroke="#E1713A" stroke-width="3"/></svg>Z Purlin</div>
+<div><svg viewBox="0 0 220 240" fill="none" stroke="#5E7186" stroke-width="12"><path d="M64 40v156h120"/><path d="M64 222h120" stroke="#E1713A" stroke-width="3"/></svg>Sheeting Angle</div>
+<div><svg viewBox="0 0 220 240" fill="none" stroke="#5E7186" stroke-width="12"><path d="M40 200h130M105 200V92c0-22 13-34 31-34s24 12 24 26-10 20-22 20"/></svg>Standing Seam Clip</div>
+</div>
+</div></section>
+
+<section class="band soft" id="photo"><div class="in">
+<h2>Real factory, real steel</h2>
+<p class="lead">Photos should show JD Infraconnect's own plant and products: bright, sharp, steel-toned, with the galvanized finish visible.</p>
+<div class="ph" style="margin-top:24px">
+<div class="do"><h3>Do</h3><ul><li>Shoot the plant in daylight with lights on and floors clean</li><li>Show C and Z profiles end-on so the shape is clear</li><li>Show bundles ready for dispatch, with labels</li><li>Use landscape photos for banners, consistent crops for product cards</li><li>Send original files, not WhatsApp copies</li></ul></div>
+<div class="no"><h3>Avoid</h3><ul><li>Stock photos that suggest another company's plant or project</li><li>Heavy filters, HDR or colour tints</li><li>Stretched or distorted profiles</li><li>Site photos without the customer's permission</li></ul></div>
+</div>
+</div></section>
+
+<section class="band dark" id="voice"><div class="in">
+<h2>How JD Infraconnect sounds</h2>
+<p class="lead">Short, factual and confident. Say what the product is and what it does. No claims we can't back with a document.</p>
+<div class="voice" style="margin-top:28px">
+<div><b>Precise</b>"Roll-formed to your drawing" beats "world-class quality".</div>
+<div><b>Helpful</b>Tell buyers exactly what to send for a quote: profile, size, thickness, length, quantity.</div>
+<div><b>Honest</b>No certifications, capacities or projects unless they are verified and approved.</div>
+</div>
+<p style="margin-top:28px;color:#fff;font:700 clamp(20px,2.4vw,28px)/1.3 Manrope">Taglines: “pre-engineering structural components” (in the logo and on the website front page) and “Precision in every profile. Strength in every structure.” (inner pages, brochures, merch).</p>
+</div></section>
+
+<section class="band" id="merch"><div class="in">
+<h2>Merch</h2>
+<p class="lead">Nine merch mockups, all carrying the original logo. The 1600 px images can go straight into a client presentation, and the vector logo files go to the printer.</p>
+<div class="g g3" style="margin-top:32px"><figure class="mk"><img src="mockups/coffee-mugs.jpg" alt="Coffee mugs mockup" loading="lazy"><figcaption><b>Coffee mugs</b><span>White mug with the full logo, navy mug with the white monogram.</span></figcaption></figure><figure class="mk"><img src="mockups/tote-bag.jpg" alt="Tote bag mockup" loading="lazy"><figcaption><b>Tote bag</b><span>Natural canvas tote for trade shows and client visits.</span></figcaption></figure><figure class="mk"><img src="mockups/t-shirts.jpg" alt="Staff T-shirts mockup" loading="lazy"><figcaption><b>Staff T-shirts</b><span>Navy tee with a white chest patch carrying the logo, and a white tee with a large front print.</span></figcaption></figure><figure class="mk"><img src="mockups/cap.jpg" alt="Embroidered cap mockup" loading="lazy"><figcaption><b>Embroidered cap</b><span>Navy cap with an embroidered white front patch carrying the logo.</span></figcaption></figure><figure class="mk"><img src="mockups/safety-helmet.jpg" alt="Safety helmet mockup" loading="lazy"><figcaption><b>Safety helmet</b><span>White site helmet with the logo sticker and a blue ID band.</span></figcaption></figure><figure class="mk"><img src="mockups/diary-and-pen.jpg" alt="Diary and pen mockup" loading="lazy"><figcaption><b>Diary and pen</b><span>Navy 2027 diary with an orange spine and a blue branded pen, for client gifting.</span></figcaption></figure><figure class="mk"><img src="mockups/desk-calendar.jpg" alt="2027 desk calendar mockup" loading="lazy"><figcaption><b>2027 desk calendar</b><span>New Year desk calendar for clients with the brand colours and C, Z and angle profiles as artwork.</span></figcaption></figure><figure class="mk"><img src="mockups/water-bottle.jpg" alt="Steel water bottle mockup" loading="lazy"><figcaption><b>Steel water bottle</b><span>Insulated bottle with the logo printed on the white body, for staff and client gifts.</span></figcaption></figure><figure class="mk"><img src="mockups/keychain.jpg" alt="Metal keychain mockup" loading="lazy"><figcaption><b>Metal keychain</b><span>Steel-rimmed keychain with the logo and the WhatsApp number, for client handouts.</span></figcaption></figure></div>
+</div></section>
+
+<section class="band soft" id="files"><div class="in">
+<h2>What's in the kit</h2>
+<div class="tw"><table><tbody><tr><td><a href="logo/svg/"><code>logo/svg/</code></a></td><td>The vector logo (SVG) for web and design software, plus the favicon crop</td></tr><tr><td><a href="logo/pdf/"><code>logo/pdf/</code></a></td><td>Print-ready vector PDFs for printers and sign makers</td></tr><tr><td><a href="logo/png/"><code>logo/png/</code></a></td><td>Transparent PNGs at 1000, 2000 and 4000 px wide</td></tr><tr><td><a href="logo/favicon/"><code>logo/favicon/</code></a></td><td>Favicons and app icons (ICO, SVG, 32 to 512 px)</td></tr><tr><td><a href="mockups/"><code>mockups/</code></a></td><td>All 9 merch mockups as SVG and 1600 px PNG</td></tr><tr><td><code>../website/</code></td><td>The complete website, ready to upload to hosting</td></tr></tbody></table></div>
+
+</div></section>
+<footer>JD Infraconnect · Plot No. 1, 2, 3, Gat No. 48/1A/3/1/5, Vasuli Road, Chakan, Khed, Pune 410501 · +91 94201 76906 · +91 86054 18872</footer>
+</body>
+</html>
