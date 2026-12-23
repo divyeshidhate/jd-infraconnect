@@ -43,6 +43,34 @@
   if (hd) { const onS = () => hd.classList.toggle("scrolled", window.scrollY > 8); addEventListener("scroll", onS, { passive: true }); onS(); }
   const started = Date.now();
 
+  // project photos open larger in a dialog; without JS the links open the image
+  const shots = [...document.querySelectorAll("a[data-lightbox]")];
+  if (shots.length && window.HTMLDialogElement) {
+    const box = document.createElement("dialog");
+    box.className = "lightbox";
+    box.setAttribute("aria-label", "Project photo");
+    box.innerHTML = '<img alt=""><button type="button" class="lb-prev" aria-label="Previous photo">‹</button><button type="button" class="lb-next" aria-label="Next photo">›</button><button type="button" class="lb-close" aria-label="Close photo">×</button>';
+    document.body.append(box);
+    const big = box.querySelector("img");
+    let at = 0;
+    const go = i => {
+      at = (i + shots.length) % shots.length;
+      big.src = shots[at].href;
+      big.alt = shots[at].querySelector("img").alt;
+    };
+    shots.forEach((a, i) => a.addEventListener("click", e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); go(i); box.showModal();
+    }));
+    box.querySelector(".lb-prev").addEventListener("click", () => go(at - 1));
+    box.querySelector(".lb-next").addEventListener("click", () => go(at + 1));
+    box.addEventListener("click", e => { if (e.target === box || e.target.closest(".lb-close")) box.close(); });
+    box.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") go(at - 1);
+      if (e.key === "ArrowRight") go(at + 1);
+    });
+  }
+
   const y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
 
