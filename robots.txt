@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://www.jdinfraconnect.com/sitemap.xml
+Sitemap: https://www.jdinfraconnect.in/sitemap.xml
