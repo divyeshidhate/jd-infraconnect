@@ -399,3 +399,11 @@ picture{display:contents}
 .lb-prev{left:calc(50% - 58px);bottom:18px}
 .lb-next{left:calc(50% + 10px);bottom:18px}
 @media(min-width:1081px) and (max-width:1180px){header.site .wrap{gap:16px}nav.main a{padding-inline:10px;white-space:nowrap}}
+/* home heading: search phrase and tagline share one h1 */
+.hero h1 .kicker{display:flex;letter-spacing:0}.hero h1 .h1t{display:block}
+/* weight calculator */
+[data-f][hidden]{display:none}
+.wres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;padding:20px;border-radius:12px;background:var(--navy);color:#C2D0DE;font-size:15px}
+.wres b{display:block;font:800 clamp(22px,3vw,32px)/1.2 var(--head);color:#fff}
+@media(max-width:480px){.wres{grid-template-columns:minmax(0,1fr)}}
+.wtext{margin-top:44px}

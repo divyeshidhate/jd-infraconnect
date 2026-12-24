@@ -12,3 +12,7 @@ Static website and brand kit for JD Infraconnect, served with GitHub Pages.
 3. Run `python3 tools/update_projects.py` (needs `pip install pillow`), then commit the changes.
 
 The script makes the web-sized copies and updates `projects.html` and the home page.
+
+## Search engines
+
+`.github/workflows/search-engines.yml` runs after every push to `main`. It waits for the new version to go live, checks every page and icon, and tells Bing (through IndexNow) to recrawl. The long-named `.txt` file in the root is the IndexNow key, so keep it. When you add a page, add it to `sitemap.xml`.

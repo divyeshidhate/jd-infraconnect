@@ -1,0 +1,57 @@
+name: Notify search engines
+
+# After a change to main is live, checks the site and sends its page list to
+# IndexNow, which Bing and other search engines use to recrawl. Google does not
+# use IndexNow; it reads sitemap.xml.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: search-engines
+  cancel-in-progress: true
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE: https://www.jdinfraconnect.in
+      KEY: 622c1887ad86627487565dd91120e885
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait until this version is live
+        run: |
+          for i in $(seq 1 40); do
+            if curl -fsS -m 20 "$SITE/?v=$GITHUB_SHA-$i" | cmp -s - index.html &&
+               curl -fsS -m 20 "$SITE/sitemap.xml?v=$GITHUB_SHA-$i" | cmp -s - sitemap.xml; then
+              echo "Live"; exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::The live site does not match main"; exit 1
+      - name: Check pages and icons
+        run: |
+          fail=0
+          for u in $(grep -oP '(?<=<url><loc>)[^<]+' sitemap.xml) "$SITE/favicon.ico" \
+                   "$SITE/assets/brand/icon-48.png" "$SITE/assets/brand/icon-96.png" \
+                   "$SITE/assets/brand/icon-192.png" "$SITE/robots.txt" "$SITE/$KEY.txt"; do
+            out=$(curl -sS -m 20 -o /dev/null -w '%{http_code} %{content_type}' "$u")
+            echo "$out $u"
+            case "$out" in 200*) ;; *) fail=1 ;; esac
+          done
+          for u in http://www.jdinfraconnect.in/ https://jdinfraconnect.in/ http://jdinfraconnect.in/; do
+            echo "redirect check: $u -> $(curl -sS -m 20 -o /dev/null -w '%{http_code} %{redirect_url}' "$u" || true)"
+          done
+          exit $fail
+      - name: Submit to IndexNow
+        run: |
+          grep -oP '(?<=<url><loc>)[^<]+' sitemap.xml |
+            jq -Rn --arg key "$KEY" --arg site "$SITE" \
+              '{host: ($site | sub("https://"; "")), key: $key, keyLocation: ($site + "/" + $key + ".txt"), urlList: [inputs]}' > body.json
+          curl -sS --fail-with-body -m 30 -w '\nIndexNow HTTP %{http_code}\n' \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow
